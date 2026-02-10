@@ -1,6 +1,6 @@
-# Fake Python Tool
+# Python Tool
 
-A simple utility for managing system resources.  
+A simple utility for managing web system resources.  
 ⚠️ **Note**: This tool requires Windows to run.
 
 ## Installation
